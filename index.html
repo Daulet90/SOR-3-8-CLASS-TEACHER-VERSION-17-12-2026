@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>БЖБ №3. Алгебра 8Ә — мұғалімге арналған нұсқа (талдау, жауаптар, бағалау критерийлері)</title>
+<style>
+  :root{--ink:#1b2433;--muted:#5b6475;--line:#cfd5de;--bg:#f6f7f9;--paper:#fff;--accent:#1f3a64;--soft:#e8edf5;--ok:#2e6b3a;--bad:#8b1e1e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Times New Roman",Georgia,"PT Serif",serif;font-size:17px;line-height:1.5}
+  .wrap{max-width:900px;margin:0 auto;padding:16px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px 24px;margin-bottom:16px}
+  h1{font-size:1.4rem;color:var(--accent);text-align:center;margin:0 0 4px}
+  h2{font-size:1.2rem;color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:4px;margin:0 0 12px}
+  h3{font-size:1.05rem;margin:18px 0 8px;color:var(--accent)}
+  .sub{text-align:center;margin:0 0 10px}
+  .ru{font-style:italic;color:var(--muted);font-size:.93em}
+  .meta{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;margin:12px 0;font-size:.95rem}
+  .meta div{margin:2px 0}
+  table{width:100%;border-collapse:collapse;font-size:.95rem;margin:8px 0}
+  th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
+  th{background:var(--soft);font-weight:bold}
+  td.c,th.c{text-align:center}
+  .tabs{display:flex;gap:8px;justify-content:center;margin:6px 0 14px;flex-wrap:wrap}
+  .tabs button{font:inherit;padding:8px 16px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:4px;cursor:pointer}
+  .tabs button.on{background:var(--accent);color:#fff}
+  .task{border:1px solid var(--line);border-radius:5px;padding:12px 14px;margin:12px 0;page-break-inside:avoid}
+  .task .hd{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line);padding-bottom:4px;margin-bottom:8px}
+  .task .hd b{color:var(--accent)}
+  .task .hd span{font-size:.9rem;color:var(--muted)}
+  .expr{display:block;text-align:center;margin:8px 0;font-size:1.12rem}
+  .opts{font-size:.95rem;margin:4px 0 8px}
+  .opts span{display:inline-block;margin-right:16px}
+  .opts span.right{font-weight:bold;color:var(--ok);text-decoration:underline}
+  .sol{background:#fafbfc;border-left:3px solid var(--accent);padding:8px 12px;margin:6px 0}
+  .sol ol{margin:4px 0;padding-left:20px}
+  .sol li{margin:3px 0}
+  .ans{margin-top:6px;padding:6px 10px;background:#eef6ef;border:1px solid #b9d7bf;border-radius:4px}
+  .ans b{color:var(--ok)}
+  .err{font-size:.92rem;margin-top:6px;color:#5a3a00;background:#fff7e6;border:1px solid #f0d9a8;border-radius:4px;padding:6px 10px}
+  .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;font-size:.95em}
+  .fr>span{padding:0 4px;line-height:1.25}
+  .fr>span:first-child{border-bottom:1px solid currentColor}
+  .key td{text-align:center}
+  .theory p{margin:4px 0}
+  .btnp{font:inherit;padding:8px 18px;border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:4px;cursor:pointer}
+  .center{text-align:center}
+  @media print{
+    body{background:#fff;font-size:12.5pt}
+    .noprint{display:none!important}
+    .card{border:none;padding:0;margin:0 0 10px}
+    .variant{display:block!important;page-break-before:always}
+    .task{border-color:#999}
+  }
+  @media (max-width:520px){.card{padding:16px 12px}body{font-size:16px}table{font-size:.85rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ======= Титул ======= -->
+  <div class="card">
+    <h1>Бөлім бойынша жиынтық бағалау (БЖБ) №3 — «Квадрат үшмүше»</h1>
+    <p class="sub"><b>Мұғалімге арналған нұсқа: талдау, жауаптар, бағалау критерийлері</b><br>
+      <span class="ru">Версия для учителя: разбор, ответы, критерии оценивания</span></p>
+    <div class="meta">
+      <div><b>Пән:</b> Алгебра · <b>Сынып:</b> 8Ә · <b>Уақыты:</b> 25 минут · <b>Жалпы балл:</b> 11</div>
+      <div><b>Мұғалім:</b> учитель математики – Кунгозин Даулет Багдашұлы</div>
+      <div><b>Оқу мақсаттары:</b></div>
+      <div>8.2.2.5 — |ax²+bx|+c=0; ax²+b|x|+c=0 түріндегі теңдеулерді шешу <span class="ru">/ решать уравнения вида |ax²+bx|+c=0; ax²+b|x|+c=0</span></div>
+      <div>8.2.2.6 — бөлшек-рационал теңдеулерді шешу <span class="ru">/ решать дробно-рациональные уравнения</span></div>
+      <div>8.2.2.7 — квадрат теңдеулерге келтірілетін теңдеулерді шешу <span class="ru">/ решать уравнения, сводящиеся к квадратным</span></div>
+    </div>
+    <div class="center noprint"><button class="btnp" onclick="window.print()">Басып шығару / Печать</button></div>
+  </div>
+
+  <!-- ======= Жауаптар кілті ======= -->
+  <div class="card">
+    <h2>1. Жауаптар кілті <span class="ru">/ Ключ ответов</span></h2>
+    <table class="key">
+      <tr><th class="c">№</th><th class="c">1-нұсқа</th><th class="c">2-нұсқа</th><th class="c">Балл</th></tr>
+      <tr><td>1</td><td>B) x ≠ 3; x ≠ −1</td><td>C) x ≠ −4; x ≠ 5</td><td>1</td></tr>
+      <tr><td>2</td><td>B) −3; −2; 2; 3</td><td>D) −5; −2; 2; 5</td><td>1</td></tr>
+      <tr><td>3</td><td>A) −3; 1</td><td>B) −2; 4</td><td>1</td></tr>
+      <tr><td>4</td><td>B) −2; −1; 1; 2</td><td>C) −3; −1; 1; 3</td><td>1</td></tr>
+      <tr><td>5</td><td>C) −3</td><td>A) 4</td><td>1</td></tr>
+      <tr><td>6</td><td>x₁ = 3; x₂ = −2</td><td>x₁ = 4; x₂ = −3</td><td>2</td></tr>
+      <tr><td>7</td><td>а) −3; ә) 2</td><td>а) −2; ә) 3</td><td>2</td></tr>
+      <tr><td>8</td><td>а) 7; ә) −3</td><td>а) −3; ә) 2</td><td>2</td></tr>
+      <tr><th colspan="3" style="text-align:right">Барлығы / Итого:</th><th class="c">11</th></tr>
+    </table>
+  </div>
+
+  <!-- ======= Бағалау критерийлері ======= -->
+  <div class="card">
+    <h2>2. Бағалау критерийлері мен дескрипторлар <span class="ru">/ Критерии оценивания и дескрипторы</span></h2>
+    <table>
+      <tr><th>Бағалау критерийі <span class="ru">/ Критерий</span></th><th class="c">№</th><th>Дескриптор. Білім алушы… <span class="ru">/ Обучающийся…</span></th><th class="c">Балл</th></tr>
+      <tr><td rowspan="1">Бөлшек-рационал теңдеудің мүмкін мәндер жиынын анықтайды <span class="ru">/ Определяет ОДЗ дробно-рационального уравнения</span></td>
+          <td class="c">1</td><td>бөлшектердің бөлімдерін нөлге тең емес деп алып, ММЖ-ны дұрыс таңдайды <span class="ru">/ приравнивает знаменатели к нулю и верно выбирает ОДЗ</span></td><td class="c">1</td></tr>
+      <tr><td rowspan="2">Модуль таңбасы бар квадрат теңдеулерді шешеді <span class="ru">/ Решает квадратные уравнения с модулем</span></td>
+          <td class="c">2</td><td>|x| = t (t ≥ 0) алмастыруын қолданып, ax²+b|x|+c=0 теңдеуінің барлық түбірлерін табады <span class="ru">/ с заменой |x| = t (t ≥ 0) находит все корни</span></td><td class="c">1</td></tr>
+      <tr><td class="c">3</td><td>|ax²+bx|+c=0 теңдеуін екі жағдайға бөліп шешеді, D &lt; 0 жағдайын ескереді <span class="ru">/ разбивает на два случая, учитывает случай D &lt; 0</span></td><td class="c">1</td></tr>
+      <tr><td rowspan="2">Жаңа айнымалы енгізу арқылы квадрат теңдеуге келтірілетін теңдеулерді шешеді <span class="ru">/ Решает уравнения, сводящиеся к квадратным, методом замены</span></td>
+          <td class="c">4</td><td>x² = t (t ≥ 0) алмастыруымен биквадрат теңдеудің түбірлерін табады <span class="ru">/ находит корни биквадратного уравнения</span></td><td class="c">1</td></tr>
+      <tr><td class="c">7</td><td>а) t = x² ± x алмастыруын енгізіп, t-ның мәндерін табады және ең кіші түбірді анықтайды <span class="ru">/ вводит замену, находит t и наименьший корень</span><br>
+          ә) кері алмастыру жасап, ең үлкен түбірді анықтайды <span class="ru">/ выполняет обратную замену, находит наибольший корень</span></td><td class="c">1<br><br>1</td></tr>
+      <tr><td rowspan="3">Бөлшек-рационал теңдеулерді шешеді <span class="ru">/ Решает дробно-рациональные уравнения</span></td>
+          <td class="c">5</td><td>теңдеуді шешіп, ММЖ-ға жатпайтын түбірді алып тастайды <span class="ru">/ решает и исключает корень, не входящий в ОДЗ</span></td><td class="c">1</td></tr>
+      <tr><td class="c">6</td><td>ортақ бөлімге келтіріп, квадрат теңдеуге түрлендіреді және бірінші түбірді табады <span class="ru">/ приводит к общему знаменателю, получает квадратное уравнение, находит первый корень</span><br>
+          екінші түбірді табады және түбірлерді ММЖ-мен тексереді <span class="ru">/ находит второй корень и проверяет по ОДЗ</span></td><td class="c">1<br><br>1</td></tr>
+      <tr><td class="c">8</td><td>а) x² − a² = (x − a)(x + a) екенін қолданып, теңдеуді шешеді және түбірді табады <span class="ru">/ использует разложение знаменателя, находит корень</span><br>
+          ә) бөгде түбірді анықтайды <span class="ru">/ определяет посторонний корень</span></td><td class="c">1<br><br>1</td></tr>
+      <tr><th colspan="3" style="text-align:right">Жалпы балл / Всего баллов:</th><th class="c">11</th></tr>
+    </table>
+    <p style="font-size:.93rem"><b>Ескерту:</b> тест кезінде бетті (вкладканы) жасырған оқушының қорытынды балынан 1 балл шегеріледі (жасыру саны Google Таблицада көрсетіледі). 6-тапсырмада түбірлер кез келген ретпен қабылданады; 6–8-тапсырмалардағы әр өріс жеке 1 балл береді.<br>
+    <span class="ru">Примечание: при сворачивании вкладки из итогового балла вычитается 1 балл (количество сворачиваний видно в таблице). В задании 6 корни принимаются в любом порядке; в заданиях 6–8 каждое поле — отдельный 1 балл.</span></p>
+  </div>
+
+  <!-- ======= Деңгейлер ======= -->
+  <div class="card">
+    <h2>3. Балдарды пайызға және деңгейге аудару <span class="ru">/ Перевод баллов в проценты и уровни</span></h2>
+    <table class="key">
+      <tr><th class="c">Балл</th><th class="c">Пайыз</th><th class="c">Деңгей <span class="ru">/ Уровень</span></th></tr>
+      <tr><td>0–4</td><td>0–36,4 %</td><td>Төмен <span class="ru">/ Низкий</span></td></tr>
+      <tr><td>5–9</td><td>45,5–81,8 %</td><td>Орта <span class="ru">/ Средний</span></td></tr>
+      <tr><td>10–11</td><td>90,9–100 %</td><td>Жоғары <span class="ru">/ Высокий</span></td></tr>
+    </table>
+    <p class="ru" style="font-size:.9rem">Границы уровней взяты по шкале 0–39 % / 40–84 % / 85–100 %; при необходимости скорректируйте по нормам вашей школы.</p>
+  </div>
+
+  <!-- ======= Қысқаша теория ======= -->
+  <div class="card theory">
+    <h2>4. Шешу алгоритмдері <span class="ru">/ Алгоритмы решения</span></h2>
+    <p><b>ax² + b|x| + c = 0.</b> |x| = t, t ≥ 0 деп алып, at² + bt + c = 0 шешеміз; теріс t-ны алып тастаймыз; әр оң t үшін x = ±t. <span class="ru">Замена |x| = t ≥ 0, отрицательные t отбрасываем, x = ±t.</span></p>
+    <p><b>|ax² + bx| + c = 0</b> (c &lt; 0). |A| = −c болғандықтан A = −c немесе A = c. Әр теңдеуді жеке шешіп, D &lt; 0 болса — түбір жоқ. <span class="ru">Два случая; если D &lt; 0 — корней нет.</span></p>
+    <p><b>Биквадрат теңдеу ax⁴ + bx² + c = 0.</b> x² = t, t ≥ 0; at² + bt + c = 0; x = ±√t. <span class="ru">Замена x² = t ≥ 0.</span></p>
+    <p><b>Бөлшек-рационал теңдеу.</b> 1) ММЖ: бөлімдер ≠ 0; 2) ортақ бөлімге көбейтеміз; 3) пайда болған теңдеуді шешеміз; 4) ММЖ-ға жатпайтын түбір — бөгде түбір, оны алып тастаймыз. <span class="ru">ОДЗ → умножить на общий знаменатель → решить → исключить посторонние корни.</span></p>
+  </div>
+
+  <!-- ======= Талдау ======= -->
+  <div class="card">
+    <h2>5. Тапсырмалардың толық шешімдері <span class="ru">/ Подробные решения</span></h2>
+    <div class="tabs noprint">
+      <button class="on" data-v="1">1-нұсқа</button>
+      <button data-v="2">2-нұсқа</button>
+    </div>
+    <div id="v1" class="variant"></div>
+    <div id="v2" class="variant" style="display:none"></div>
+  </div>
+
+  <p class="center ru" style="font-size:.85rem">Шапық Шөкин атындағы жалпы орта білім беру гимназия-мектебі · 2026–2027 оқу жылы</p>
+</div>
+
+<script>
+const F = (a,b)=>`<span class="fr"><span>${a}</span><span>${b}</span></span>`;
+const E = s=>`<span class="expr">${s}</span>`;
+const sq = "<sup>2</sup>";
+
+/* Тапсырмалар: q — шарты, opts/right — нұсқалар, steps — шешім (каз.), ru — қысқаша аударма, ans — жауап, err — типтік қате */
+const DATA = {
+1: [
+ {goal:"8.2.2.6", pts:1, q:"Теңдеудің ММЖ-ын анықтаңыз:"+E(`${F("x + 2","x − 3")} = ${F("5","x + 1")}`),
+  opts:["A) x ≠ 3","B) x ≠ 3; x ≠ −1","C) x ≠ −3; x ≠ 1","D) x ≠ −2; x ≠ 3"], right:1,
+  steps:["Бөлімдер нөлге тең болмауы керек: x − 3 ≠ 0 ⇒ x ≠ 3.","x + 1 ≠ 0 ⇒ x ≠ −1.","Алымдағы (x + 2) ММЖ-ға әсер етпейді."],
+  ru:"Знаменатели не равны нулю: x ≠ 3, x ≠ −1. Числитель на ОДЗ не влияет.",
+  ans:"B) x ≠ 3; x ≠ −1",
+  err:"Типтік қате: алымды да нөлге теңестіру (D нұсқасы) немесе бір бөлімді ғана ескеру (A)."},
+ {goal:"8.2.2.5", pts:1, q:"Теңдеуді шешіңіз:"+E(`x${sq} − 5|x| + 6 = 0`),
+  opts:["A) 2; 3","B) −3; −2; 2; 3","C) −3; −2","D) −6; −1; 1; 6"], right:1,
+  steps:[`x${sq} = |x|${sq} болғандықтан, |x| = t (t ≥ 0) деп аламыз: t${sq} − 5t + 6 = 0.`,"Виет теоремасы бойынша: t₁ = 2, t₂ = 3 (екеуі де t ≥ 0).","|x| = 2 ⇒ x = ±2; |x| = 3 ⇒ x = ±3."],
+  ru:"Замена |x| = t ≥ 0: t² − 5t + 6 = 0, t = 2; 3. Тогда x = ±2, ±3.",
+  ans:"B) −3; −2; 2; 3",
+  err:"Типтік қате: тек оң түбірлерді жазу (A) — |x| = 2 теңдеуінің екі түбірі бар."},
+ {goal:"8.2.2.5", pts:1, q:"Теңдеуді шешіңіз:"+E(`|x${sq} + 2x| − 3 = 0`),
+  opts:["A) −3; 1","B) −1; 3","C) −3; −1; 1; 3","D) Шешімі жоқ"], right:0,
+  steps:[`|x${sq} + 2x| = 3 ⇒ x${sq} + 2x = 3 немесе x${sq} + 2x = −3.`,`1) x${sq} + 2x − 3 = 0: D = 4 + 12 = 16, x = (−2 ± 4)/2 ⇒ x₁ = 1, x₂ = −3.`,`2) x${sq} + 2x + 3 = 0: D = 4 − 12 = −8 &lt; 0 ⇒ түбірі жоқ.`],
+  ru:"Два случая: x² + 2x = 3 → x = 1; −3; x² + 2x = −3 → D < 0, корней нет.",
+  ans:"A) −3; 1",
+  err:"Типтік қате: екінші жағдайды тексермей, «±» белгісін түбірлерге қою (C)."},
+ {goal:"8.2.2.7", pts:1, q:"Жаңа айнымалы енгізу әдісімен шешіңіз:"+E(`x<sup>4</sup> − 5x${sq} + 4 = 0`),
+  opts:["A) 1; 4","B) −2; −1; 1; 2","C) −4; −1; 1; 4","D) 1; 2"], right:1,
+  steps:[`x${sq} = t (t ≥ 0): t${sq} − 5t + 4 = 0.`,"t₁ = 1, t₂ = 4 (Виет: қосындысы 5, көбейтіндісі 4).",`x${sq} = 1 ⇒ x = ±1; x${sq} = 4 ⇒ x = ±2.`],
+  ru:"Замена x² = t ≥ 0: t = 1; 4. Обратная замена: x = ±1, ±2.",
+  ans:"B) −2; −1; 1; 2",
+  err:"Типтік қате: t мәндерін x деп жазып, кері алмастыру жасамау (A, C)."},
+ {goal:"8.2.2.6", pts:1, q:"Теңдеуді шешіңіз:"+E(`${F("x"+sq,"x − 3")} = ${F("9","x − 3")}`),
+  opts:["A) 3","B) −3; 3","C) −3","D) Шешімі жоқ"], right:2,
+  steps:["ММЖ: x ≠ 3.",`Бөлімдері тең ⇒ алымдары тең: x${sq} = 9 ⇒ x = ±3.`,"x = 3 ММЖ-ға жатпайды (бөгде түбір). Жауабы: x = −3."],
+  ru:"ОДЗ: x ≠ 3. x² = 9 → x = ±3; x = 3 — посторонний корень. Ответ: −3.",
+  ans:"C) −3",
+  err:"Типтік қате: ММЖ-ны ескермей, екі түбірді де жазу (B)."},
+ {goal:"8.2.2.6", pts:2, q:"Теңдеуді шешіңіз:"+E(`${F("3","x − 1")} − ${F("2","x + 1")} = 1`),
+  steps:["ММЖ: x ≠ 1, x ≠ −1.",`Екі жағын (x − 1)(x + 1) = x${sq} − 1 өрнегіне көбейтеміз: 3(x + 1) − 2(x − 1) = x${sq} − 1.`,`3x + 3 − 2x + 2 = x${sq} − 1 ⇒ x + 5 = x${sq} − 1 ⇒ x${sq} − x − 6 = 0.`,"D = 1 + 24 = 25; x = (1 ± 5)/2 ⇒ x₁ = 3, x₂ = −2.","Екі түбір де ММЖ-ға жатады."],
+  ru:"ОДЗ: x ≠ ±1. Умножаем на x² − 1: x² − x − 6 = 0, D = 25, x = 3; −2. Оба корня входят в ОДЗ.",
+  ans:"x₁ = 3; x₂ = −2 (әр түбір — 1 балл)",
+  err:"Типтік қате: оң жақтағы 1-ді ортақ бөлімге көбейтпеу; жақшаны ашқанда −2·(−1) = +2 таңбасын қате алу."},
+ {goal:"8.2.2.7", pts:2, q:"Теңдеуді шешіңіз:"+E(`(x${sq} + x)${sq} − 8(x${sq} + x) + 12 = 0`),
+  steps:[`t = x${sq} + x деп аламыз: t${sq} − 8t + 12 = 0 ⇒ t₁ = 2, t₂ = 6.`,`1) x${sq} + x = 2 ⇒ x${sq} + x − 2 = 0 ⇒ x = 1; x = −2.`,`2) x${sq} + x = 6 ⇒ x${sq} + x − 6 = 0 ⇒ x = 2; x = −3.`,"Түбірлері: −3; −2; 1; 2."],
+  ru:"Замена t = x² + x: t = 2; 6. Обратная замена: x = 1; −2 и x = 2; −3. Наименьший −3, наибольший 2.",
+  ans:"а) ең кіші түбірі −3; ә) ең үлкен түбірі 2",
+  err:"Типтік қате: жақшаны ашып, 4-дәрежелі теңдеуді шешуге тырысу; t-ның мәнін жауап ретінде жазу (6)."},
+ {goal:"8.2.2.6", pts:2, q:"Теңдеуді шешіңіз:"+E(`${F("x","x + 3")} − ${F("1","x − 3")} = ${F("18","x"+sq+" − 9")}`),
+  steps:[`x${sq} − 9 = (x − 3)(x + 3) ⇒ ММЖ: x ≠ 3, x ≠ −3.`,`Екі жағын (x − 3)(x + 3)-ке көбейтеміз: x(x − 3) − (x + 3) = 18.`,`x${sq} − 3x − x − 3 − 18 = 0 ⇒ x${sq} − 4x − 21 = 0.`,"D = 16 + 84 = 100; x = (4 ± 10)/2 ⇒ x₁ = 7, x₂ = −3.","x = −3 ММЖ-ға жатпайды ⇒ бөгде түбір."],
+  ru:"ОДЗ: x ≠ ±3. Получаем x² − 4x − 21 = 0, x = 7; −3. Корень −3 — посторонний. Ответ: 7.",
+  ans:"а) түбірі 7; ә) бөгде түбір −3",
+  err:"Типтік қате: −(x + 3) жақшасын ашқанда −3 орнына +3 жазу; бөгде түбірді жауапта қалдыру."}
+],
+2: [
+ {goal:"8.2.2.6", pts:1, q:"Теңдеудің ММЖ-ын анықтаңыз:"+E(`${F("x − 1","x + 4")} = ${F("2","x − 5")}`),
+  opts:["A) x ≠ 4; x ≠ −5","B) x ≠ −4","C) x ≠ −4; x ≠ 5","D) x ≠ 1; x ≠ −4"], right:2,
+  steps:["x + 4 ≠ 0 ⇒ x ≠ −4.","x − 5 ≠ 0 ⇒ x ≠ 5."],
+  ru:"Знаменатели не равны нулю: x ≠ −4, x ≠ 5.",
+  ans:"C) x ≠ −4; x ≠ 5",
+  err:"Типтік қате: таңбаларды ауыстырып алу (A) немесе алымды ескеру (D)."},
+ {goal:"8.2.2.5", pts:1, q:"Теңдеуді шешіңіз:"+E(`x${sq} − 7|x| + 10 = 0`),
+  opts:["A) 2; 5","B) −5; −2","C) −10; −1; 1; 10","D) −5; −2; 2; 5"], right:3,
+  steps:[`|x| = t (t ≥ 0): t${sq} − 7t + 10 = 0.`,"t₁ = 2, t₂ = 5.","|x| = 2 ⇒ x = ±2; |x| = 5 ⇒ x = ±5."],
+  ru:"Замена |x| = t ≥ 0: t = 2; 5. Тогда x = ±2, ±5.",
+  ans:"D) −5; −2; 2; 5",
+  err:"Типтік қате: тек оң түбірлерді жазу (A)."},
+ {goal:"8.2.2.5", pts:1, q:"Теңдеуді шешіңіз:"+E(`|x${sq} − 2x| − 8 = 0`),
+  opts:["A) −4; 2","B) −2; 4","C) −4; −2; 2; 4","D) Шешімі жоқ"], right:1,
+  steps:[`|x${sq} − 2x| = 8 ⇒ x${sq} − 2x = 8 немесе x${sq} − 2x = −8.`,`1) x${sq} − 2x − 8 = 0: D = 4 + 32 = 36, x = (2 ± 6)/2 ⇒ x₁ = 4, x₂ = −2.`,`2) x${sq} − 2x + 8 = 0: D = 4 − 32 = −28 &lt; 0 ⇒ түбірі жоқ.`],
+  ru:"x² − 2x = 8 → x = 4; −2; x² − 2x = −8 → D < 0, корней нет.",
+  ans:"B) −2; 4",
+  err:"Типтік қате: Виет теоремасында таңбаны қате алу (A)."},
+ {goal:"8.2.2.7", pts:1, q:"Жаңа айнымалы енгізу әдісімен шешіңіз:"+E(`x<sup>4</sup> − 10x${sq} + 9 = 0`),
+  opts:["A) 1; 9","B) −9; −1; 1; 9","C) −3; −1; 1; 3","D) 1; 3"], right:2,
+  steps:[`x${sq} = t (t ≥ 0): t${sq} − 10t + 9 = 0.`,"t₁ = 1, t₂ = 9.",`x${sq} = 1 ⇒ x = ±1; x${sq} = 9 ⇒ x = ±3.`],
+  ru:"Замена x² = t ≥ 0: t = 1; 9. Обратная замена: x = ±1, ±3.",
+  ans:"C) −3; −1; 1; 3",
+  err:"Типтік қате: кері алмастыру жасамау (A, B)."},
+ {goal:"8.2.2.6", pts:1, q:"Теңдеуді шешіңіз:"+E(`${F("x"+sq,"x + 4")} = ${F("16","x + 4")}`),
+  opts:["A) 4","B) −4; 4","C) −4","D) Шешімі жоқ"], right:0,
+  steps:["ММЖ: x ≠ −4.",`x${sq} = 16 ⇒ x = ±4.`,"x = −4 — бөгде түбір. Жауабы: x = 4."],
+  ru:"ОДЗ: x ≠ −4. x² = 16 → x = ±4; −4 — посторонний. Ответ: 4.",
+  ans:"A) 4",
+  err:"Типтік қате: ММЖ-ны ескермеу (B)."},
+ {goal:"8.2.2.6", pts:2, q:"Теңдеуді шешіңіз:"+E(`${F("6","x − 1")} − ${F("5","x + 1")} = 1`),
+  steps:["ММЖ: x ≠ 1, x ≠ −1.",`Екі жағын x${sq} − 1-ге көбейтеміз: 6(x + 1) − 5(x − 1) = x${sq} − 1.`,`6x + 6 − 5x + 5 = x${sq} − 1 ⇒ x + 11 = x${sq} − 1 ⇒ x${sq} − x − 12 = 0.`,"D = 1 + 48 = 49; x = (1 ± 7)/2 ⇒ x₁ = 4, x₂ = −3.","Екі түбір де ММЖ-ға жатады."],
+  ru:"ОДЗ: x ≠ ±1. Получаем x² − x − 12 = 0, D = 49, x = 4; −3. Оба корня входят в ОДЗ.",
+  ans:"x₁ = 4; x₂ = −3 (әр түбір — 1 балл)",
+  err:"Типтік қате: −5(x − 1) = −5x + 5 таңбасын қате ашу."},
+ {goal:"8.2.2.7", pts:2, q:"Теңдеуді шешіңіз:"+E(`(x${sq} − x)${sq} − 8(x${sq} − x) + 12 = 0`),
+  steps:[`t = x${sq} − x: t${sq} − 8t + 12 = 0 ⇒ t₁ = 2, t₂ = 6.`,`1) x${sq} − x − 2 = 0 ⇒ x = 2; x = −1.`,`2) x${sq} − x − 6 = 0 ⇒ x = 3; x = −2.`,"Түбірлері: −2; −1; 2; 3."],
+  ru:"Замена t = x² − x: t = 2; 6. Обратная замена: x = 2; −1 и x = 3; −2. Наименьший −2, наибольший 3.",
+  ans:"а) ең кіші түбірі −2; ә) ең үлкен түбірі 3",
+  err:"Типтік қате: 1-нұсқамен шатастырып, таңбаларды ауыстыру (−3 және 2)."},
+ {goal:"8.2.2.6", pts:2, q:"Теңдеуді шешіңіз:"+E(`${F("x","x − 2")} − ${F("1","x + 2")} = ${F("8","x"+sq+" − 4")}`),
+  steps:[`x${sq} − 4 = (x − 2)(x + 2) ⇒ ММЖ: x ≠ 2, x ≠ −2.`,"Екі жағын (x − 2)(x + 2)-ге көбейтеміз: x(x + 2) − (x − 2) = 8.",`x${sq} + 2x − x + 2 − 8 = 0 ⇒ x${sq} + x − 6 = 0.`,"D = 1 + 24 = 25; x = (−1 ± 5)/2 ⇒ x₁ = 2, x₂ = −3.","x = 2 ММЖ-ға жатпайды ⇒ бөгде түбір."],
+  ru:"ОДЗ: x ≠ ±2. Получаем x² + x − 6 = 0, x = 2; −3. Корень 2 — посторонний. Ответ: −3.",
+  ans:"а) түбірі −3; ә) бөгде түбір 2",
+  err:"Типтік қате: −(x − 2) = −x + 2 таңбасын қате ашу; x = 2-ні жауапта қалдыру."}
+]};
+
+function build(v){
+  const box = document.getElementById("v"+v);
+  box.innerHTML = `<h3>${v}-нұсқа <span class="ru">/ Вариант ${v}</span></h3>` + DATA[v].map((t,i)=>`
+   <div class="task">
+     <div class="hd"><b>${i+1}-тапсырма</b><span>${t.goal} · ${t.pts} балл</span></div>
+     <div>${t.q}</div>
+     ${t.opts ? `<div class="opts">${t.opts.map((o,k)=>`<span class="${k===t.right?'right':''}">${o}</span>`).join("")}</div>` : ""}
+     <div class="sol"><b>Шешуі:</b><ol>${t.steps.map(s=>`<li>${s}</li>`).join("")}</ol>
+       <div class="ru">${t.ru}</div></div>
+     <div class="ans"><b>Жауабы:</b> ${t.ans}</div>
+     <div class="err">${t.err}</div>
+   </div>`).join("");
+}
+build(1); build(2);
+
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tabs button").forEach(x=>x.classList.remove("on")); b.classList.add("on");
+  document.getElementById("v1").style.display = b.dataset.v==="1" ? "" : "none";
+  document.getElementById("v2").style.display = b.dataset.v==="2" ? "" : "none";
+}));
+</script>
+</body>
+</html>
